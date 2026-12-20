@@ -1,0 +1,19 @@
+{
+  "title": "Tente Algo Novo: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica",
+  "upload_type": "software",
+  "description": "<p>Aplicativo gratuito e de código aberto, para Android e web, com 225 sugestões de atividades simples do dia a dia como apoio não farmacológico à saúde mental e à qualidade de vida, para uso no cuidado farmacêutico. Permite sortear uma atividade, consultar a lista completa e incluir atividades próprias, guardadas apenas no aparelho. Programa registrado no INPI (BR512025001690-5). Mantido pelo Lab Coral (Laboratório de Saúde Digital e IA Aplicada à Clínica), Departamento de Ciências Farmacêuticas, Universidade Federal de Pernambuco.</p><p>Aplicação web: https://wallacebottacin.github.io/tente-algo-novo/</p>",
+  "creators": [
+    {"name": "Bottacin, Wallace Entringer", "affiliation": "Lab Coral, Departamento de Ciências Farmacêuticas, Universidade Federal de Pernambuco"},
+    {"name": "Bottacin, Wadham Entringer"},
+    {"name": "Reis, Walleri Christini Torelli"},
+    {"name": "Souza, Thaís Teles de"},
+    {"name": "Melchiors, Ana Carolina"}
+  ],
+  "license": "GPL-3.0-or-later",
+  "language": "por",
+  "keywords": ["saúde mental", "qualidade de vida", "tratamento não farmacológico", "farmácia clínica", "cuidado farmacêutico", "ativação comportamental", "mental health", "clinical pharmacy", "mHealth"],
+  "related_identifiers": [
+    {"identifier": "https://wallacebottacin.github.io/tente-algo-novo/", "relation": "isDocumentedBy", "resource_type": "software"},
+    {"identifier": "https://labcoral.org/", "relation": "isPartOf", "resource_type": "other"}
+  ]
+}

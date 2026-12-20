@@ -1,0 +1,9 @@
+# Tente Algo Novo
+
+> Aplicativo gratuito (web e Android) com 225 sugestões de atividades simples do dia a dia, como apoio não farmacológico à saúde mental e à qualidade de vida no cuidado farmacêutico. Em português do Brasil, sem cadastro, os dados ficam no aparelho.
+
+- [Aplicativo web](https://wallacebottacin.github.io/tente-algo-novo/): sortear uma atividade, ver a lista completa e incluir atividades próprias.
+- [Código-fonte](https://github.com/wallacebottacin/tente-algo-novo): app Android (Java) e versão web, licença GPL-3.0 com termo de atribuição.
+
+Autoria: Wallace Entringer Bottacin, Wadham Entringer Bottacin, Walleri Christini Torelli Reis, Thaís Teles de Souza e Ana Carolina Melchiors. Registro INPI BR512025001690-5. Mantido pelo Lab Coral (labcoral.org), Departamento de Ciências Farmacêuticas da UFPE.
+Não é dispositivo médico e não substitui acompanhamento profissional. Em sofrimento intenso: CVV 188.

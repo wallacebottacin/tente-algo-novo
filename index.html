@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tente Algo Novo · atividades para qualidade de vida e saúde mental</title>
+<meta name="description" content="Aplicativo gratuito com 225 sugestões de atividades simples para o dia a dia, apoio não farmacológico à saúde mental e à qualidade de vida no cuidado farmacêutico.">
+<meta name="author" content="Wallace Entringer Bottacin">
+<meta name="keywords" content="saúde mental, qualidade de vida, tratamento não farmacológico, farmácia clínica, cuidado farmacêutico, ativação comportamental, bem-estar, Lab Coral, UFPE">
+<meta name="theme-color" content="#674fa3">
+<link rel="canonical" href="https://wallacebottacin.github.io/tente-algo-novo/">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Tente Algo Novo">
+<meta property="og:description" content="Sorteie uma atividade nova para hoje. 225 sugestões simples de bem-estar, gratuitas e sem cadastro.">
+<meta property="og:url" content="https://wallacebottacin.github.io/tente-algo-novo/">
+<meta property="og:image" content="https://wallacebottacin.github.io/tente-algo-novo/assets/img/icon-512.png">
+<link rel="stylesheet" href="assets/css/app.css?v=__BUILD__">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["SoftwareApplication","WebApplication"],"@id":"https://wallacebottacin.github.io/tente-algo-novo/#app","name":"Tente Algo Novo","alternateName":"Tente Algo Novo: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica","url":"https://wallacebottacin.github.io/tente-algo-novo/","applicationCategory":"HealthApplication","operatingSystem":"Web, Android","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"license":"https://www.gnu.org/licenses/gpl-3.0.html","softwareVersion":"1.1.0","codeRepository":"https://github.com/wallacebottacin/tente-algo-novo","description":"Sugestões de atividades simples do dia a dia como apoio não farmacológico à saúde mental e à qualidade de vida, para uso no cuidado farmacêutico.","author":[{"@type":"Person","name":"Wallace Entringer Bottacin","url":"https://labcoral.org"},{"@type":"Person","name":"Wadham Entringer Bottacin"},{"@type":"Person","name":"Walleri Christini Torelli Reis"},{"@type":"Person","name":"Thaís Teles de Souza"},{"@type":"Person","name":"Ana Carolina Melchiors"}],"publisher":{"@id":"https://labcoral.org/#org"}},
+{"@type":"ResearchOrganization","@id":"https://labcoral.org/#org","name":"Lab Coral · Laboratório de Saúde Digital e IA Aplicada à Clínica","url":"https://labcoral.org","parentOrganization":{"@type":"CollegeOrUniversity","name":"Universidade Federal de Pernambuco"}}
+]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<main id="main">
+
+<section class="view" id="v-home" data-view="home">
+  <div class="top wave">
+    <h1>Que tal tentar algo novo hoje?</h1>
+  </div>
+  <nav class="cards" aria-label="O que você quer fazer">
+    <a class="card" href="#sortear"><img src="assets/img/card1.webp" width="945" height="330" alt="Sortear: pra quando quiser coisas inesperadas"></a>
+    <a class="card" href="#listar"><img src="assets/img/card2.webp" width="945" height="330" alt="Listar: pra quando quiser fazer muitas coisas"></a>
+    <a class="card" href="#incluir"><img src="assets/img/card3.webp" width="945" height="330" alt="Incluir: pra quando quiser colocar as suas coisas"></a>
+  </nav>
+  <p class="note">Gratuito, sem cadastro e sem anúncios. O que você inclui fica guardado só neste aparelho. <a href="#sobre">Sobre o aplicativo</a></p>
+</section>
+
+<section class="view" id="v-sortear" data-view="sortear" hidden>
+  <div class="top"><h2>Vamos tentar algo novo?</h2></div>
+  <div class="draw">
+    <p id="sorteada" class="sorteada" aria-live="polite">Toque no botão para sortear uma atividade.</p>
+    <div class="row">
+      <button class="btn primary" id="btSortear" type="button">Sortear algo novo!</button>
+      <button class="btn" id="btFeito" type="button" hidden>Fiz! ✓</button>
+    </div>
+    <p class="muted" id="progresso"></p>
+  </div>
+  <a class="btn back" href="#">Voltar</a>
+</section>
+
+<section class="view" id="v-listar" data-view="listar" hidden>
+  <div class="top"><h2>Lista de coisas</h2><p>Role para ver todos os itens. Toque em um item para marcar como feito.</p></div>
+  <label class="search"><span class="sr">Buscar na lista</span><input id="busca" type="search" placeholder="Buscar (ex.: música, amigo, ler)" autocomplete="off"></label>
+  <p class="muted" id="contagem"></p>
+  <ul class="lista" id="lista"></ul>
+  <a class="btn back" href="#">Voltar</a>
+</section>
+
+<section class="view" id="v-incluir" data-view="incluir" hidden>
+  <div class="top"><h2>Inclua as suas coisas</h2><p>Escreva algo que você gostaria de tentar. Ela entra no sorteio e na lista.</p></div>
+  <form id="formIncluir" class="form">
+    <label for="nova" class="sr">Nova atividade</label>
+    <textarea id="nova" rows="3" maxlength="200" placeholder="Ex.: Visitar a feira de artesanato do bairro"></textarea>
+    <button class="btn primary" type="submit">Salvar</button>
+    <p id="msgIncluir" class="msg" role="status" aria-live="polite"></p>
+  </form>
+  <a class="btn back" href="#">Voltar</a>
+</section>
+
+<section class="view about" id="v-sobre" data-view="sobre" hidden>
+  <div class="top"><h2>Sobre o Tente Algo Novo</h2></div>
+  <div class="txt">
+    <p>O Tente Algo Novo sugere atividades simples para o dia a dia: cuidar de si, se aproximar das pessoas, descobrir arte e música, se movimentar, organizar a vida. A ideia vem das abordagens não farmacológicas em saúde mental, como a ativação comportamental, em que pequenas ações prazerosas ou significativas ajudam a quebrar a rotina e a melhorar o humor e a qualidade de vida.</p>
+    <p>Foi pensado para o cuidado farmacêutico: o farmacêutico clínico pode recomendar o aplicativo como apoio, junto com o plano de cuidado de cada pessoa. Ele não faz diagnóstico, não coleta dados e não substitui o acompanhamento por profissionais de saúde.</p>
+    <div class="alerta"><strong>Se você está em sofrimento intenso,</strong> procure ajuda. O CVV atende de graça, 24 horas, pelo telefone 188 ou em cvv.org.br. Em emergência, ligue 192 (SAMU).</div>
+    <h3>Autoria</h3>
+    <p>Wallace Entringer Bottacin, Wadham Entringer Bottacin, Walleri Christini Torelli Reis, Thaís Teles de Souza e Ana Carolina Melchiors. Programa de computador registrado no INPI (processo BR512025001690-5). Mantido pelo <a href="https://labcoral.org">Lab Coral</a> (Laboratório de Saúde Digital e IA Aplicada à Clínica), Departamento de Ciências Farmacêuticas da Universidade Federal de Pernambuco.</p>
+    <h3>Como citar</h3>
+    <div class="ref"><p class="ref-t" id="citacao">BOTTACIN, Wallace Entringer; BOTTACIN, Wadham Entringer; REIS, Walleri Christini Torelli; SOUZA, Thaís Teles de; MELCHIORS, Ana Carolina. <strong>Tente Algo Novo</strong>: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica. Versão 1.1.0. Recife: Lab Coral, Universidade Federal de Pernambuco, 2026. Software. Disponível em: https://wallacebottacin.github.io/tente-algo-novo/.</p>
+      <div class="ref-bar"><button class="btn small" type="button" id="btCopiar">📋 Copiar referência</button><span id="copiado" class="muted" role="status" aria-live="polite"></span></div></div>
+    <h3>Código aberto</h3>
+    <p>Software livre sob a licença GPL-3.0, com termo de atribuição. O código do aplicativo Android e desta versão web está em <a href="https://github.com/wallacebottacin/tente-algo-novo">github.com/wallacebottacin/tente-algo-novo</a>. Sugestões de novas atividades são bem-vindas pelo GitHub.</p>
+    <p class="muted">Ferramenta de apoio ao bem-estar. Não é dispositivo médico e não substitui avaliação profissional.</p>
+  </div>
+  <a class="btn back" href="#">Voltar</a>
+</section>
+
+</main>
+<footer class="foot">
+  <a href="https://labcoral.org" class="lc"><img src="assets/img/labcoral.svg" alt="" width="28" height="28"> Lab Coral · UFPE</a>
+  <span>· <a href="#sobre">Sobre e como citar</a> · <a href="https://github.com/wallacebottacin/tente-algo-novo">Código-fonte</a></span>
+</footer>
+<script src="assets/js/atividades.js?v=__BUILD__"></script>
+<script src="assets/js/app.js?v=__BUILD__"></script>
+</body>
+</html>

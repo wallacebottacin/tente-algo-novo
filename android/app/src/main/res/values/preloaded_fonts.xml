@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/alata</item>
+        <item>@font/alef_bold</item>
+        <item>@font/barlow</item>
+        <item>@font/barlow_black</item>
+        <item>@font/barlow_bold</item>
+        <item>@font/barlow_extrabold</item>
+        <item>@font/barlow_medium</item>
+        <item>@font/barlow_semi_condensed_bold</item>
+        <item>@font/barlow_semibold</item>
+    </array>
+</resources>

@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.iml
+.gradle/
+android/local.properties
+android/.idea/
+android/app/build/
+android/build/
+android/app/release/
+*.aab
+*.apk
+*.jks
+*.keystore

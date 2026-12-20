@@ -1,0 +1,17 @@
+# Histórico de versões
+
+## [1.1.0] · 2026-12-20
+### Novo
+- Versão web (PWA) publicada no GitHub Pages, que funciona em iPhone, Android e computador, inclusive sem internet depois da primeira visita.
+- Sorteio sem repetição até passar por todas as atividades, marcação de atividades feitas, busca na lista e remoção das atividades incluídas pelo usuário (versão web).
+- Tela "Sobre" com autoria, referência para citar e orientação de ajuda (CVV 188).
+- Licença GPL-3.0 com termo de atribuição, `CITATION.cff` e metadados para o Zenodo.
+
+### Corrigido (app Android)
+- O botão "Voltar" abria uma nova tela inicial em vez de voltar, empilhando telas.
+- Leitura da lista de atividades agora em UTF-8 explícito e sem cortar o texto em vírgulas.
+- Nome do aplicativo exibido como "Tente Algo Novo".
+- Correções de ortografia em nove atividades (crase, acentos e "Pinterest").
+
+## [1.0.0] · 2023-06-13
+- Versão original do app Android, registrada no INPI (BR512025001690-5).

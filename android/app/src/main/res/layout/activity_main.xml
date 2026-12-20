@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/app_vtan_image_background1" />
+
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="309dp"
+        android:layout_height="187dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="55dp"
+        android:fontFamily="@font/barlow_extrabold"
+        android:lineSpacingExtra="-8dp"
+        android:text="Que tal tentar algo novo hoje?"
+        android:textSize="48sp"
+        android:typeface="normal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnSortear"
+        android:layout_width="389dp"
+        android:layout_height="138dp"
+        android:layout_marginTop="270dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:src="@drawable/app_button1"
+        android:text="Sortear"
+        android:contentDescription="Botão que sorteia uma atividade"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imageView" />
+
+    <ImageButton
+        android:id="@+id/btnLista"
+        android:layout_width="389dp"
+        android:layout_height="138dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:src="@drawable/app_button2"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:text="Listar"
+        android:contentDescription="Botão que lista as atividades"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnSortear" />
+
+    <ImageButton
+        android:id="@+id/btnInserir"
+        android:layout_width="389dp"
+        android:layout_height="138dp"
+        android:layout_marginTop="12dp"
+        android:background="@android:color/transparent"
+        android:scaleType="centerInside"
+        android:src="@drawable/app_button3"
+        android:paddingStart="15dp"
+        android:paddingEnd="15dp"
+        android:text="Inserir"
+        android:contentDescription="Botão que insere uma atividade"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnLista" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

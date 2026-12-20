@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wallacebottacin.github.io/tente-algo-novo/sitemap.xml
