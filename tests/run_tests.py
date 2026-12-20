@@ -67,6 +67,7 @@ def main():
 
         # Sortear
         pg.click('a[href="#sortear"]')
+        pg.wait_for_selector('#v-sortear', state='visible', timeout=5000)
         check('abre a tela de sorteio', pg.locator('#v-sortear').is_visible())
         vistas = set()
         for _ in range(30):
@@ -82,6 +83,7 @@ def main():
         feita = pg.locator('#sorteada').inner_text()
         check('marcar como feita', 'Você já fez 1' in pg.locator('#progresso').inner_text())
         pg.click('.view:not([hidden]) .back')
+        pg.wait_for_selector('#v-home', state='visible', timeout=5000)
         check('Voltar retorna ao início', pg.locator('#v-home').is_visible())
 
         # Listar
