@@ -3,6 +3,7 @@
 **Aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica.**
 
 [![Abrir o aplicativo](https://img.shields.io/badge/abrir-aplicativo%20web-674fa3)](https://wallacebottacin.github.io/tente-algo-novo/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25461041.svg)](https://doi.org/10.5281/zenodo.25461041)
 [![Licença: GPL v3](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)](LICENSE)
 
 O Tente Algo Novo sugere atividades simples para o dia a dia: cuidar de si, se aproximar das pessoas, descobrir arte e música, se movimentar, organizar a vida. São 225 sugestões, inspiradas nas abordagens não farmacológicas em saúde mental, como a ativação comportamental. O farmacêutico clínico pode recomendar o aplicativo como apoio dentro do plano de cuidado de cada pessoa.
@@ -55,7 +56,7 @@ O APK de teste fica em `android/app/build/outputs/apk/debug/`.
 
 ## Como citar
 
-> BOTTACIN, Wallace Entringer; BOTTACIN, Wadham Entringer; REIS, Walleri Christini Torelli; SOUZA, Thaís Teles de; MELCHIORS, Ana Carolina. **Tente Algo Novo**: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica. Versão 1.1.0. Recife: Lab Coral, Universidade Federal de Pernambuco, 2026. Software. Disponível em: https://wallacebottacin.github.io/tente-algo-novo/.
+> BOTTACIN, Wallace Entringer; BOTTACIN, Wadham Entringer; REIS, Walleri Christini Torelli; SOUZA, Thaís Teles de; MELCHIORS, Ana Carolina. **Tente Algo Novo**: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica. Versão 1.1.0. Recife: Lab Coral, Universidade Federal de Pernambuco, 2026. Software. DOI: 10.5281/zenodo.25461041. Disponível em: https://wallacebottacin.github.io/tente-algo-novo/.
 
 O arquivo [`CITATION.cff`](CITATION.cff) permite gerar a citação em APA e BibTeX pelo botão "Cite this repository" do GitHub.
 
