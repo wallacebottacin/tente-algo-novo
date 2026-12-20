@@ -41,6 +41,7 @@ def main():
     dados = json.loads(js[js.index('['):js.rindex(']') + 1])
     check('atividades.js igual ao CSV do Android (rode tools/gen_atividades.py)', dados == csv, f'{len(dados)} x {len(csv)}')
     check('lista sem repetições', len(set(csv)) == len(csv))
+    check('nenhuma atividade sugere bebida alcoólica', not any(w in l.lower() for l in csv for w in ['vinho', 'cerveja', 'cachaça']))
     textos = ''.join(ler(p) for p in ['index.html', 'assets/js/app.js', 'README.md', 'NOTICE.md', 'CHANGELOG.md'] ) + '\n'.join(csv)
     check('nenhum travessão (em dash)', '\u2014' not in textos)
     for erro in ['Vá à um', 'Pintrest', 'à pelo menos', 'Veja videos']:

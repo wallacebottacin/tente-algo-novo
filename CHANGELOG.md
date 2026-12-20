@@ -11,6 +11,7 @@
 - O botão "Voltar" abria uma nova tela inicial em vez de voltar, empilhando telas.
 - Leitura da lista de atividades agora em UTF-8 explícito e sem cortar o texto em vírgulas.
 - Nome do aplicativo exibido como "Tente Algo Novo".
+- A atividade "Beba um vinho" foi trocada por "Prepare um suco natural de uma fruta que você nunca provou", já que o app é recomendado a pessoas que podem usar psicofármacos.
 - Correções de ortografia em nove atividades (crase, acentos e "Pinterest").
 
 ## [1.0.0] · 2023-06-13

@@ -22,4 +22,5 @@ Programa de computador registrado no Instituto Nacional da Propriedade Industria
 
 - Bibliotecas AndroidX e Material Components (Google), sob a Apache License 2.0, baixadas pelo Gradle no momento da compilação.
 - Gradle Wrapper (`android/gradle/wrapper/`), sob a Apache License 2.0.
+- **Ilustrações** dos botões, das telas e do ícone do aplicativo (`android/app/src/main/res/drawable/`, `android/app/src/main/res/mipmap-*/`, `android/app/src/main/ic_launcher-playstore.png`, `assets/img/card*.webp`, `assets/img/icon-*.png` e `docs/img/`): criadas com elementos do Canva, usados sob a licença de conteúdo do Canva do titular. Não são cobertas pela GPL. Quem redistribuir ou modificar o aplicativo deve substituí-las ou ter licença própria para esses elementos.
 - Logotipo do **Lab Coral** (`assets/img/labcoral.svg`): marca do laboratório, usada apenas na versão oficial. Não é coberta pela GPL e deve ser removida das versões modificadas.
