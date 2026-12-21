@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## [1.1.1] · 2026-12-21
+- Estatísticas de uso agregadas e anônimas com o GoatCounter (sem cookies, sem identificar pessoas), para medir o alcance do projeto. Política de privacidade atualizada com o que é contado e a base legal.
+
 ## [Não lançado] · 2026-12-20
 - Rodapé padronizado com registro no INPI, nível de maturidade tecnológica (TRL 9), DOI e e-mail institucional para parcerias, colaborações e relato de problemas.
 - Política de privacidade e termos de uso e isenção de responsabilidade.

@@ -44,7 +44,7 @@
     var restantes = lista.filter(function (t) { return estado.vistas.indexOf(t) < 0 && t !== atual; });
     if (!restantes.length) { estado.vistas = []; restantes = lista.filter(function (t) { return t !== atual; }); if (!restantes.length) restantes = lista; }
     atual = restantes[Math.floor(Math.random() * restantes.length)];
-    estado.vistas.push(atual); salvar();
+    estado.vistas.push(atual); salvar(); if (window.lcEvento) lcEvento('tan-sorteio', 'Tente Algo Novo: atividade sorteada');
     var p = $('sorteada'); p.textContent = atual; p.classList.remove('anim'); void p.offsetWidth; p.classList.add('anim');
     $('btSortear').textContent = 'Sortear outra';
     var bf = $('btFeito'); bf.hidden = false; marcarBotaoFeito();
@@ -57,7 +57,7 @@
   }
   function alternarFeito(t) {
     var i = estado.feitas.indexOf(t);
-    if (i >= 0) estado.feitas.splice(i, 1); else estado.feitas.push(t);
+    if (i >= 0) estado.feitas.splice(i, 1); else { estado.feitas.push(t); if (window.lcEvento) lcEvento('tan-feita', 'Tente Algo Novo: atividade marcada como feita'); }
     salvar();
   }
   function atualizarProgresso() {

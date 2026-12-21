@@ -31,7 +31,7 @@ Não há cadastro, anúncios nem coleta de dados. O que a pessoa inclui ou marca
 
 | Pasta | Conteúdo |
 |---|---|
-| `android/` | App Android original (Java, Android Studio), com as correções da versão 1.1.0 |
+| `android/` | App Android original (Java, Android Studio), com as correções da versão 1.1.1 |
 | `android/app/src/main/assets/listaDeTarefas.csv` | **Lista de atividades**, uma por linha. É a fonte única para o Android e para a web |
 | `index.html`, `assets/` | Versão web (PWA), sem dependências e sem etapa de compilação |
 | `tools/gen_atividades.py` | Gera `assets/js/atividades.js` a partir do CSV |
@@ -56,7 +56,7 @@ O APK de teste fica em `android/app/build/outputs/apk/debug/`.
 
 ## Como citar
 
-> BOTTACIN, Wallace Entringer; BOTTACIN, Wadham Entringer; REIS, Walleri Christini Torelli; SOUZA, Thaís Teles de; MELCHIORS, Ana Carolina. **Tente Algo Novo**: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica. Versão 1.1.0. Recife: Lab Coral, Universidade Federal de Pernambuco, 2026. Software. DOI: 10.5281/zenodo.25461041. Disponível em: https://wallacebottacin.github.io/tente-algo-novo/.
+> BOTTACIN, Wallace Entringer; BOTTACIN, Wadham Entringer; REIS, Walleri Christini Torelli; SOUZA, Thaís Teles de; MELCHIORS, Ana Carolina. **Tente Algo Novo**: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica. Versão 1.1.1. Recife: Lab Coral, Universidade Federal de Pernambuco, 2026. Software. DOI: 10.5281/zenodo.25461041. Disponível em: https://wallacebottacin.github.io/tente-algo-novo/.
 
 O DOI 10.5281/zenodo.25461041 (Zenodo) aponta sempre para a versão mais recente; cada versão também tem DOI próprio no Zenodo. O arquivo [`CITATION.cff`](CITATION.cff) permite gerar a citação em APA e BibTeX pelo botão "Cite this repository" do GitHub.
 

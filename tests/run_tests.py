@@ -57,6 +57,7 @@ def main():
         kw = {'executable_path': os.environ['CHROME']} if os.environ.get('CHROME') else {}
         b = p.chromium.launch(**kw)
         ctx = b.new_context(viewport={'width': 390, 'height': 844})
+        ctx.route(re.compile(r'gc\.zgo\.at|goatcounter\.com'), lambda r: r.fulfill(status=200, content_type='text/javascript', body=''))
         pg = ctx.new_page()
         pg.on('pageerror', lambda e: errors.append(str(e)))
         pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)

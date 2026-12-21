@@ -14,13 +14,13 @@ authors:
     given-names: Thaís Teles de
   - family-names: Melchiors
     given-names: Ana Carolina
-version: 1.1.0
+version: 1.1.1
 doi: 10.5281/zenodo.25461041
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25461041
     description: "DOI do projeto (todas as versões), Zenodo"
-date-released: 2026-12-20
+date-released: 2026-12-21
 license: GPL-3.0-or-later
 url: "https://wallacebottacin.github.io/tente-algo-novo/"
 repository-code: "https://github.com/wallacebottacin/tente-algo-novo"
