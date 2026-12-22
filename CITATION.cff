@@ -14,7 +14,7 @@ authors:
     given-names: Thaís Teles de
   - family-names: Melchiors
     given-names: Ana Carolina
-version: 1.1.1
+version: 1.2.0
 doi: 10.5281/zenodo.25461041
 identifiers:
   - type: doi

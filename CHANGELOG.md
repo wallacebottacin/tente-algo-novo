@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## [1.2.0] · 2026-12-21
+- Nova página com as 225 ideias separadas por tema, legível sem abrir o aplicativo.
+- Resumo do produto na página inicial, títulos de cada tela para leitores de tela e foco visual ajustado.
+
 ## [1.1.1] · 2026-12-21
 - Estatísticas de uso agregadas e anônimas com o GoatCounter (sem cookies, sem identificar pessoas), para medir o alcance do projeto. Política de privacidade atualizada com o que é contado e a base legal.
 
