@@ -57,6 +57,9 @@ def main():
     dados = json.loads(js[js.index('['):js.rindex(']') + 1])
     check('atividades.js igual ao CSV do Android (rode tools/gen_atividades.py)', dados == csv, f'{len(dados)} x {len(csv)}')
     check('lista sem repetições', len(set(csv)) == len(csv))
+    check('total de 225 atividades', len(csv) == 225 and '225' in ler('index.html') and '225' in ler('README.md'), len(csv))
+    fora = ['Escreva as histórias por trás de cada cicatriz que você tem em seu corpo', 'Liste os seus medos e crie um plano para que eles nunca se concretizem', 'Identifique hábitos que você tenha que possam estar incomodando outras pessoas', 'Identifique todas as causas de estresse na sua vida e faça uma lista', 'Crie uma lista de coisas que você detesta', 'Hoje será o seu primeiro dia sem fumar', 'Vá até um bar novo', 'Leia sobre a segunda guerra mundial', 'Faça uma refeição vendado', 'Ande descalço', 'Informe a sua família que você é doador de órgãos', 'Reflita sobre qual legado você gostaria de deixar para o mundo', 'Perdoe alguém', 'Tente ficar em silêncio a maior parte do dia', 'Não reclame de nada durante todo o dia', 'Liste as responsabilidades que você não gostaria de ter', 'Liste pontos que você sabe que pode melhorar no trabalho', 'Hoje não adicione açúcar em nada', 'Hoje não adicione sal em nada', 'Não coma carne por 1 dia']
+    check('itens inadequados ao apoio em saúde mental não voltam (revisão de 21/12/2026)', not set(fora) & set(csv), set(fora) & set(csv))
     check('nenhuma atividade sugere bebida alcoólica', not any(w in l.lower() for l in csv for w in ['vinho', 'cerveja', 'cachaça']))
     textos = ''.join(ler(p) for p in ['index.html', 'assets/js/app.js', 'README.md', 'NOTICE.md', 'CHANGELOG.md'] ) + '\n'.join(csv)
     check('nenhum travessão (em dash)', '\u2014' not in textos)

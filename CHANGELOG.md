@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## [1.3.0] · 2026-12-21
+- Vinte atividades trocadas por não combinarem com o apoio em saúde mental (remetiam a trauma, medo, morte, autocrítica, isolamento, fumo, bar ou restrição alimentar). O total segue em 225, na versão web e no Android.
+
 ## [1.2.2] · 2026-12-21
 - Dados estruturados com a mesma identidade do autor usada em wallacebottacin.com.br e labcoral.org.
 - Botões e links com pelo menos 24 px de altura no celular.
