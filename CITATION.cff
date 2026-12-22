@@ -1,4 +1,4 @@
-cff-version: 1.2.1
+cff-version: 1.2.2
 message: "Se você usar o Tente Algo Novo, por favor cite-o conforme abaixo."
 title: "Tente Algo Novo: aplicativo para promoção da qualidade de vida e tratamentos não farmacológicos em saúde mental na farmácia clínica"
 type: software
@@ -14,7 +14,7 @@ authors:
     given-names: Thaís Teles de
   - family-names: Melchiors
     given-names: Ana Carolina
-version: 1.2.1
+version: 1.2.2
 doi: 10.5281/zenodo.25461041
 identifiers:
   - type: doi

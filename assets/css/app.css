@@ -57,6 +57,8 @@ h3{font-size:1.15rem;margin:26px 0 6px}
 .foot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 8px;text-align:center;color:var(--muted);font-size:.85rem;padding:18px 12px 26px}
 .foot a{color:var(--muted)}
 .lc{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+.foot a,.note a,.txt a,.ref a,.alerta a{padding-block:4px}
+.lista .rm{min-height:24px}
 .lc img{vertical-align:middle}
 
 h2.sub{font-size:1.15rem;line-height:1.4;font-weight:700;margin:26px 0 6px}

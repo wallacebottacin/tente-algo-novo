@@ -4,8 +4,10 @@ Uso:  python tests/run_tests.py            (usa o Chromium do Playwright)
       CHROME=/caminho/chrome python tests/run_tests.py
 Sai com código 1 se algum teste falhar.
 """
-import functools, http.server, json, os, re, socketserver, sys, threading
+import pathlib, functools, http.server, json, os, re, socketserver, sys, threading
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import comum
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORT = int(os.environ.get('PORT', '8798'))
@@ -147,6 +149,8 @@ def main():
         check('copiar referência com Acesso em', clip.startswith('BOTTACIN, Wallace') and 'Acesso em:' in clip)
         check('hash desconhecido volta ao início', (pg.goto(base + '#xyz') or True) and pg.locator('#v-home').is_visible())
 
+        comum.identidade(pathlib.Path(__file__).resolve().parent.parent, check)
+        comum.toque(b, base, ['', '#listar', '#sobre', 'atividades/', 'privacidade/', 'termos/'], check)
         check('sem erros no console', not errors, '; '.join(errors[:3]))
         b.close()
     srv.shutdown()

@@ -1,5 +1,9 @@
 # Histórico de versões
 
+## [1.2.2] · 2026-12-21
+- Dados estruturados com a mesma identidade do autor usada em wallacebottacin.com.br e labcoral.org.
+- Botões e links com pelo menos 24 px de altura no celular.
+
 ## [1.2.1] · 2026-12-21
 - Correção: sem internet, a página inicial podia ser trocada pela última página de leitura visitada.
 
