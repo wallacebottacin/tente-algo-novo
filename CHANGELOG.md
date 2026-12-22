@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## [1.2.1] · 2026-12-21
+- Correção: sem internet, a página inicial podia ser trocada pela última página de leitura visitada.
+
 ## [1.2.0] · 2026-12-21
 - Nova página com as 225 ideias separadas por tema, legível sem abrir o aplicativo.
 - Resumo do produto na página inicial, títulos de cada tela para leitores de tela e foco visual ajustado.
