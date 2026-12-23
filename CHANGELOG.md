@@ -1,5 +1,8 @@
 # Histórico de versões
 
+## [1.3.1] · 2026-12-22
+- Link para o portfólio de programas no rodapé de todas as páginas.
+
 ## [1.3.0] · 2026-12-21
 - Vinte atividades trocadas por não combinarem com o apoio em saúde mental (remetiam a trauma, medo, morte, autocrítica, isolamento, fumo, bar ou restrição alimentar). O total segue em 225, na versão web e no Android.
 
